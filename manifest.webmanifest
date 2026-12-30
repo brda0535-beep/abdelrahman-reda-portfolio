@@ -1,0 +1,20 @@
+{
+  "name": "Abdelrahman Reda",
+  "short_name": "A.R",
+  "description": "Portfolio of Abdelrahman Reda, BIM technical architect.",
+  "id": "/abdelrahman-reda-portfolio/",
+  "start_url": "/abdelrahman-reda-portfolio/",
+  "scope": "/abdelrahman-reda-portfolio/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["portfolio", "design", "architecture"],
+  "icons": [
+    { "src": "/abdelrahman-reda-portfolio/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/abdelrahman-reda-portfolio/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/abdelrahman-reda-portfolio/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
